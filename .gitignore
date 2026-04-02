@@ -1,0 +1,39 @@
+# Visual Studio build output
+x64/
+x86/
+Debug/
+Release/
+Project2/x64/
+Project2/x86/
+Project2/Debug/
+Project2/Release/
+
+# Visual Studio cache / metadata
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# Compiled binaries
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.lib
+*.dll
+*.exp
+
+# Build logs and temp files
+*.log
+*.tlog
+*.cache
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+*.AssemblyAttributes.cpp
+*.AssemblyReference.cache
+*.SuggestedBindingRedirects.cache
+*.metagen
+*.vsidx
